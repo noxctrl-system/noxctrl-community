@@ -10,7 +10,7 @@ Nachbau. Projektwebsite: [www.noxctrl.com](https://www.noxctrl.com).
 - [SHA-256-Prüfsumme des ZIPs](https://github.com/noxctrl-system/noxctrl-community/releases/latest/download/SHA256SUMS.txt)
 - [Releasebeschreibung und Versionshistorie](https://github.com/noxctrl-system/noxctrl-community/releases)
 
-Die aktuelle ZIP-Datei ist **7.224.095 Bytes** groß. Die passende Prüfsumme steht
+Die aktuelle ZIP-Datei ist **7.225.934 Bytes** groß. Die passende Prüfsumme steht
 in der oben verlinkten `SHA256SUMS.txt`.
 
 Bitte das benannte **NoxCtrL-Nachbaupaket.zip** aus den Release-Dateien verwenden.
@@ -32,6 +32,8 @@ abgeglichen. Die iPhone-/iPad-App wird separat über Apple bereitgestellt.
 
 Die aktualisierte Paketfassung ergänzt Aufbau- und BOM-Hinweise zum
 ESP32-Referenzboard und zum einfachen Hub sowie einen Verweis zum Gehäusedruck.
+Der vom Entwickler verwendete Miuzei-Schrankenservo ist mit Produktlink,
+5-V-Versorgung und der benötigten Menge von zwei Servos pro Box dokumentiert.
 Die Firmwarequellen sind dabei unverändert geblieben.
 
 Enthalten sind:
