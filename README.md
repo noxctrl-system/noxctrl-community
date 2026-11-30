@@ -10,7 +10,7 @@ Nachbau. Projektwebsite: [www.noxctrl.com](https://www.noxctrl.com).
 - [SHA-256-Prüfsumme des ZIPs](https://github.com/noxctrl-system/noxctrl-community/releases/latest/download/SHA256SUMS.txt)
 - [Releasebeschreibung und Versionshistorie](https://github.com/noxctrl-system/noxctrl-community/releases)
 
-Die aktuelle ZIP-Datei ist **7.225.934 Bytes** groß. Die passende Prüfsumme steht
+Die aktuelle ZIP-Datei ist **7.225.985 Bytes** groß. Die passende Prüfsumme steht
 in der oben verlinkten `SHA256SUMS.txt`.
 
 Bitte das benannte **NoxCtrL-Nachbaupaket.zip** aus den Release-Dateien verwenden.
