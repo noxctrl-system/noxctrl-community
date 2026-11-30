@@ -10,6 +10,9 @@ Nachbau. Projektwebsite: [www.noxctrl.com](https://www.noxctrl.com).
 - [SHA-256-Prüfsumme des ZIPs](https://github.com/noxctrl-system/noxctrl-community/releases/latest/download/SHA256SUMS.txt)
 - [Releasebeschreibung und Versionshistorie](https://github.com/noxctrl-system/noxctrl-community/releases)
 
+Die aktuelle ZIP-Datei ist **7.224.095 Bytes** groß. Die passende Prüfsumme steht
+in der oben verlinkten `SHA256SUMS.txt`.
+
 Bitte das benannte **NoxCtrL-Nachbaupaket.zip** aus den Release-Dateien verwenden.
 Die von GitHub zusätzlich erzeugten „Source code“-Archive enthalten nur den
 Stand dieses Download-Repositorys. Im Nachbaupaket liegt eine weitere
@@ -27,6 +30,10 @@ Die Firmwarequellen gehören zum geprüften Stand für NoxCtrL 6.3, Build 5.
 Die enthaltene Govee-Anleitung ist mit App 6.3, Build 6, und Hub-Firmware 6.3.1
 abgeglichen. Die iPhone-/iPad-App wird separat über Apple bereitgestellt.
 
+Die aktualisierte Paketfassung ergänzt Aufbau- und BOM-Hinweise zum
+ESP32-Referenzboard und zum einfachen Hub sowie einen Verweis zum Gehäusedruck.
+Die Firmwarequellen sind dabei unverändert geblieben.
+
 Enthalten sind:
 
 - Arduino-Quellcode für NOS, Box und NoxHub sowie Build- und Uploadanleitung.
@@ -35,13 +42,28 @@ Enthalten sind:
   STEP-Datei.
 - Govee-Einrichtungsanleitung, Sicherheitshinweise und vollständige Lizenztexte.
 
-Das Paket enthält keine fertigen Flash-Binärdateien, keine Webapp, keine
-iPhone-/iPad-App-Dateien oder App-Quellen und keine NoxConvAmp-Firmware oder
-NoxConvAmp-Hardwareunterlagen. Ein vollständiger NoxHub-Schaltplan oder
-Hub-Aufbauplan ist ebenfalls nicht enthalten; die Firmwareanleitung beschreibt
-den ESP32-Grundaufbau und die im Code vorgesehenen optionalen Anschlüsse.
+Das Paket enthält keine fertigen Flash-Binärdateien, keine Webapp und keine
+iPhone-/iPad-App-Dateien oder App-Quellen.
 
 ## Vor dem Nachbau
+
+**Referenzboard ist das ELEGOO ESP32 Devkit Module mit USB-C, CP2102 und
+30 Pins (2 × 15), klassischer ESP32 mit 4 MB Flash.** Verdrahtung und
+Platinenaufbau sind darauf ausgelegt. Andere ESP32-Boards können trotz
+mechanischer Passung eine andere Pinbelegung haben. Versorgungspins,
+GPIO-Zuordnung und Einbaurichtung vor dem Einsetzen abgleichen. Das
+Arduino-Boardprofil „ESP32 Dev Module“ allein bestätigt keine Austauschbarkeit.
+
+**Für den aktuellen NoxHub genügen das passende ESP32-Board, Hub-Firmware und
+geeignete USB-Stromversorgung.** Eine zusätzliche Hub-Platine oder
+DummyCar-Schaltung ist nicht erforderlich. DummyCar war ein früherer Entwicklungsaufbau.
+Die dafür weiterhin im Code vorgesehenen Anschlüsse bleiben beim einfachen
+Hub unbeschaltet; Einzelheiten stehen in `01_Firmware/BUILD.md` im ZIP.
+
+Für den Gehäusedruck verweist die Paketdokumentation auf
+[360Druck.de](https://360druck.de). Gehäuse-Druckdateien sind nicht im ZIP
+enthalten; die mitgelieferten 3MF-/STEP-Dateien sind Materialleisten zum
+Sortieren der Bauteile.
 
 Die Hardwareunterlagen sind ein Entwicklungsstand und **keine neue
 Fertigungsfreigabe**. Historischer Gerbersatz und später geänderte KiCad-Quellen
